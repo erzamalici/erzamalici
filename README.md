@@ -104,7 +104,7 @@ Analyzed customer purchasing behavior using a dataset containing over one millio
   <!-- GitHub Activity Graph -->
 <div align="center">
   <img
-    src="https://ghchart.rshah.org/0A66C2/YOUR_USERNAME"
+    src="https://ghchart.rshah.org/0A66C2/erzamalici"
     alt="GitHub Contribution Graph"
     width="100%"
   />
