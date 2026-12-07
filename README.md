@@ -102,7 +102,8 @@ Analyzed customer purchasing behavior using a dataset containing over one millio
 <div align="center">
 
   <!-- GitHub Activity Graph -->
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=erzamalici&theme=github-compact&hide_border=true&area=true" alt="GitHub Activity Graph" />
+  <img
+  width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph username=erzamalici&theme=github-compact&hide_border=true&area=true" alt="GitHub Activity Graph"/>
 
   <br/>
 
