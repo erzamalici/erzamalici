@@ -100,7 +100,15 @@ Analyzed customer purchasing behavior using a dataset containing over one millio
 ## 📈 GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=erzamalici&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erzamalici&layout=compact&theme=github_dark&hide_border=true" />
-</div>
 
+  <!-- GitHub Activity Graph -->
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=erzamalici&theme=github-compact&hide_border=true&area=true" alt="GitHub Activity Graph" />
+
+  <br/>
+
+  <!-- Profile Summary Cards -->
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=erzamalici&theme=github_dark" alt="Profile Details" />
+
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=erzamalici&theme=github_dark" alt="Most Used Languages" />
+
+</div>
